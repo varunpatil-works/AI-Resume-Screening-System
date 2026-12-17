@@ -14,3 +14,4 @@ dist/
 # Candidate Memory Database
 *.db
 *.db-*
+/AI-Resume-Screening-System/
