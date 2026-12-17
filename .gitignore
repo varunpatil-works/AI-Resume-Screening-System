@@ -10,3 +10,7 @@ build/
 dist/
 .DS_Store
 .langgraph_api/
+
+# Candidate Memory Database
+*.db
+*.db-*
